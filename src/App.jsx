@@ -178,21 +178,20 @@ function App() {
             />
             </div>
             <div className="rg w-[30%]">
-              <h1 className="text-7xl">Still Running,</h1>
-              <h1 className="text-7xl">Not Hunting</h1>
+              <h1 className="text-4xl">But He Didn't Make Jinx.</h1>
+              <h1 className="text-5xl">You Did.</h1>
               <p className="mt-10 text-x font-[Helvetica_Now_Display]">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                Provident, exercitationem.
+                This interface isn’t meant to be read — it’s meant to be explored. 
+                Every screen, transition, and interaction is designed to feel responsive, reactive, 
+                and intentional, turning visual storytelling into a playable experience.
               </p>
               <p className="mt-3 text-x font-[Helvetica_Now_Display]">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                Eius, minima! Ab, odio earum sit quia, expedita similique nihil iusto voluptatum possimus optio hic non. 
-                Sed ex consequuntur voluptates voluptas dolorem dolore aperiam impedit error accusantium.
+                Inspired by the Arcane universe and reinterpreted through a gamified UI lens, this page blends character narrative with interface logic. 
+                Motion, hierarchy, and feedback work together like game mechanics — guiding attention, rewarding interaction, and maintaining flow.
               </p>
               <p className="mt-10 text-x font-[Helvetica_Now_Display]">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                Eius, minima! Ab, odio earum sit quia, expedita similique nihil iusto voluptatum possimus optio hic non. 
-                Sed ex consequuntur voluptates voluptas dolorem dolore aperiam impedit error accusantium.
+                Built as a concept for modern, game-inspired web experiences, this project demonstrates how UI systems, animation, 
+                and narrative design can merge to create interfaces that feel alive, immersive, and controlled — even in chaos.
               </p>
               <button className="mt-8 bg-yellow-500 px-6 py-6 text-black text-4xl">Download Now</button>
             </div>
